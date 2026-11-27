@@ -4,6 +4,7 @@ Date: 28 November 2026
 
 ## Results
 
+| Check | Passed? | What I read |
 | --- | --- | --- |
 | 1. The two AI apps | Pass | Nothing. Claude and ChatGPT both gave 4 customers above 10,000; Claude also flagged Saltmarsh Inn and Corner Cup Coffee Co., which are exactly 10,000 and so not "above". I checked both answers against `customers.csv` myself. |
 | 2. Files, folders and zip files | Pass | Nothing. I zipped `copperleaf/emails`, unzipped it into a folder on my Desktop and all 4 emails were there. The zip (`copperleaf.zip`) is on my Desktop. I also deleted the original `copperleaf/emails` folder from my repo by mistake; I saw it in GitHub Desktop's Changes tab and discarded the change before committing. |
